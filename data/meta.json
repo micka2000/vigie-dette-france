@@ -1,4 +1,10 @@
 {
- "mis_a_jour": "2026-11-29T01:48+00:00",
- "echecs": []
+ "mis_a_jour": "2026-11-29T15:45+00:00",
+ "echecs": [
+  {
+   "serie": "notations.json",
+   "date": "2026-11-29",
+   "erreur": "note à vérifier : S&P A+ (négative) le 2026-11-27 selon countryeconomy.com"
+  }
+ ]
 }
