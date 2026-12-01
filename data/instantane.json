@@ -1,6 +1,6 @@
 {
   "jour": "2026-11-30",
-  "indice": 53,
+  "indice": 55,
   "niveau": "tension",
   "niveauTexte": {
     "fr": "Tension",
@@ -42,7 +42,7 @@
         "cle": "target",
         "niveau": "tension",
         "nom": "Solde TARGET2",
-        "valeur": "-3,1 %"
+        "valeur": "-3,7 %"
       }
     ],
     "en": [
@@ -76,7 +76,7 @@
         "cle": "target",
         "niveau": "tension",
         "nom": "TARGET2 balance",
-        "valeur": "-3.1%"
+        "valeur": "-3.7%"
       }
     ]
   }
