@@ -1,4 +1,10 @@
 {
- "mis_a_jour": "2026-12-02T16:33+00:00",
- "echecs": []
+ "mis_a_jour": "2026-12-03T07:59+00:00",
+ "echecs": [
+  {
+   "serie": "non_residents.json",
+   "date": "2026-12-03",
+   "erreur": "HTTPError : HTTP Error 409: Conflict"
+  }
+ ]
 }
