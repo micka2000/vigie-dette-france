@@ -5,9 +5,9 @@
   {
    "agence": "S&P",
    "note": "A+",
-   "perspective": "stable",
-   "derniere": "2026-05-29",
-   "prochaine": "2026-11-27",
+   "perspective": "négative",
+   "derniere": "2026-11-27",
+   "prochaine": null,
    "historique": [
     {
      "date": "2000-01-01",
@@ -36,7 +36,7 @@
      "source": "https://www.lafinancepourtous.com/2025/10/20/agences-de-notation-sp-degrade-la-note-de-la-france-et-rejoint-fitch/"
     }
    ],
-   "source_derniere": "https://echosplus.com/2026/05/30/dette-francaise-sp-maintient-la-note-de-la-france-a-a-avec-perspective-stable/"
+   "source_derniere": "https://www.boursorama.com/bourse/actualites/s-p-assortit-la-note-souveraine-de-la-france-d-une-perspective-negative-480ecf2212c42e72497c6bc0bc15ec88"
   },
   {
    "agence": "Moody's",
@@ -107,5 +107,5 @@
    "source_derniere": "https://www.boursorama.com/actualite-economique/actualites/fitch-maintient-la-note-a-de-la-france-mais-abaisse-sa-perspective-47ade4a2068a8dce45a9e55ee341d690"
   }
  ],
- "verification": "Dates et notes vérifiées sur des articles de presse le 20/10/2026 (maintien de Moody's du 23/10/2026 ajouté le 26/10/2026 ; perspective négative de Fitch du 30/10/2026 ajoutée le 01/11/2026 d'après Boursorama et Wikipédia, countryeconomy.com pas encore à jour). Depuis le 21/10/2026, un changement de note ou de perspective plus récent que ce fichier est appliqué automatiquement s'il est confirmé par Wikipédia et countryeconomy.com, sinon signalé dans data/meta.json. Les dates de prochaine revue restent saisies à la main (calendrier annuel des agences)."
+ "verification": "Dates et notes vérifiées sur des articles de presse le 20/10/2026 (maintien de Moody's du 23/10/2026 ajouté le 26/10/2026 ; perspective négative de Fitch du 30/10/2026 ajoutée le 01/11/2026 d'après Boursorama et Wikipédia, countryeconomy.com pas encore à jour ; perspective négative de S&P du 27/11/2026 ajoutée le 08/12/2026 d'après Boursorama et countryeconomy.com, Wikipédia pas encore à jour). Depuis le 21/10/2026, un changement de note ou de perspective plus récent que ce fichier est appliqué automatiquement s'il est confirmé par Wikipédia et countryeconomy.com, sinon signalé dans data/meta.json. Les dates de prochaine revue restent saisies à la main (calendrier annuel des agences)."
 }

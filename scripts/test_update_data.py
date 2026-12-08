@@ -273,13 +273,13 @@ class Notations(unittest.TestCase):
         self.assertEqual(u.maj_notations(self.ratings, self.sources(self.wiki, self.ce)), (self.ratings, []))
 
     def test_degradation_confirmee_par_les_deux_sources(self):
-        wiki = {**self.wiki, "S&P": ("A", "stable", "2026-11-27")}
-        ce = {**self.ce, "S&P": ("A", "stable", "2026-11-28")}
+        wiki = {**self.wiki, "S&P": ("A", "stable", "2027-05-28")}
+        ce = {**self.ce, "S&P": ("A", "stable", "2027-05-29")}
         nouveau, alertes = u.maj_notations(self.ratings, self.sources(wiki, ce))
         self.assertEqual(alertes, [])
         sp = next(a for a in nouveau["agences"] if a["agence"] == "S&P")
-        self.assertEqual((sp["note"], sp["perspective"], sp["derniere"]), ("A", "stable", "2026-11-27"))
-        self.assertEqual(sp["historique"][-1], {"date": "2026-11-27", "note": "A", "source": "https://en.wikipedia.org/wiki/x"})
+        self.assertEqual((sp["note"], sp["perspective"], sp["derniere"]), ("A", "stable", "2027-05-28"))
+        self.assertEqual(sp["historique"][-1], {"date": "2027-05-28", "note": "A", "source": "https://en.wikipedia.org/wiki/x"})
 
     def test_une_seule_source_alerte_sans_modifier(self):
         wiki = {**self.wiki, "Fitch": ("A", "négative", "2026-11-20")}
@@ -288,8 +288,8 @@ class Notations(unittest.TestCase):
         self.assertEqual(alertes, ["note à vérifier : Fitch A (négative) le 2026-11-20 selon Wikipédia"])
 
     def test_sources_en_desaccord(self):
-        wiki = {**self.wiki, "S&P": ("A", "stable", "2026-11-27")}
-        ce = {**self.ce, "S&P": ("A", "négative", "2026-11-27")}
+        wiki = {**self.wiki, "S&P": ("A", "stable", "2027-05-28")}
+        ce = {**self.ce, "S&P": ("A", "négative", "2027-05-28")}
         nouveau, alertes = u.maj_notations(self.ratings, self.sources(wiki, ce))
         self.assertEqual(nouveau, self.ratings)
         self.assertEqual(len(alertes), 2)
