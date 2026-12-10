@@ -1,6 +1,6 @@
 {
-  "jour": "2026-12-08",
-  "indice": 8,
+  "jour": "2026-12-09",
+  "indice": 9,
   "niveau": "calme",
   "niveauTexte": {
     "fr": "Calme",
@@ -17,14 +17,14 @@
         "niveau": "calme",
         "nom": "Écart Canada-États-Unis 10 ans",
         "valeur": "-130 pb",
-        "sous": "Canada 10 ans 3,71 %",
-        "taux": "Canada 10 ans 3,71 % · États-Unis 5,01 %"
+        "sous": "Canada 10 ans 3,62 %",
+        "taux": "Canada 10 ans 3,62 % · États-Unis 4,92 %"
       },
       {
         "cle": "adjudications",
         "niveau": "calme",
         "nom": "Couverture des adjudications",
-        "valeur": "2,30"
+        "valeur": "2,23"
       },
       {
         "cle": "non-residents",
@@ -45,14 +45,14 @@
         "niveau": "calme",
         "nom": "10-year Canada-US gap",
         "valeur": "-130 bp",
-        "sous": "10-year Canada 3.71%",
-        "taux": "10-year Canada 3.71% · US 5.01%"
+        "sous": "10-year Canada 3.62%",
+        "taux": "10-year Canada 3.62% · US 4.92%"
       },
       {
         "cle": "adjudications",
         "niveau": "calme",
         "nom": "Auction cover",
-        "valeur": "2.30"
+        "valeur": "2.23"
       },
       {
         "cle": "non-residents",
