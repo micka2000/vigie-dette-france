@@ -1,5 +1,5 @@
 {
-  "jour": "2026-12-11",
+  "jour": "2026-12-14",
   "indice": 9,
   "niveau": "calme",
   "niveauTexte": {
@@ -16,9 +16,9 @@
         "cle": "spread",
         "niveau": "calme",
         "nom": "Écart Canada-États-Unis 10 ans",
-        "valeur": "-129 pb",
-        "sous": "Canada 10 ans 3,59 %",
-        "taux": "Canada 10 ans 3,59 % · États-Unis 4,88 %"
+        "valeur": "-131 pb",
+        "sous": "Canada 10 ans 3,55 %",
+        "taux": "Canada 10 ans 3,55 % · États-Unis 4,86 %"
       },
       {
         "cle": "adjudications",
@@ -44,9 +44,9 @@
         "cle": "spread",
         "niveau": "calme",
         "nom": "10-year Canada-US gap",
-        "valeur": "-129 bp",
-        "sous": "10-year Canada 3.59%",
-        "taux": "10-year Canada 3.59% · US 4.88%"
+        "valeur": "-131 bp",
+        "sous": "10-year Canada 3.55%",
+        "taux": "10-year Canada 3.55% · US 4.86%"
       },
       {
         "cle": "adjudications",
