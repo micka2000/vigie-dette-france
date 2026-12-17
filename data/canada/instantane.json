@@ -1,6 +1,6 @@
 {
   "jour": "2026-12-15",
-  "indice": 9,
+  "indice": 10,
   "niveau": "calme",
   "niveauTexte": {
     "fr": "Calme",
@@ -30,7 +30,7 @@
         "cle": "non-residents",
         "niveau": "calme",
         "nom": "Part des non-résidents",
-        "valeur": "46,0 %"
+        "valeur": "47,0 %"
       },
       {
         "cle": "notations",
@@ -58,7 +58,7 @@
         "cle": "non-residents",
         "niveau": "calme",
         "nom": "Non-resident share",
-        "valeur": "46.0%"
+        "valeur": "47.0%"
       },
       {
         "cle": "notations",
