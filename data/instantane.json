@@ -1,5 +1,5 @@
 {
-  "jour": "2026-12-17",
+  "jour": "2026-12-18",
   "indice": 55,
   "niveau": "tension",
   "niveauTexte": {
@@ -16,9 +16,9 @@
         "cle": "spread",
         "niveau": "crise",
         "nom": "Spread OAT-Bund 10 ans",
-        "valeur": "130 pb",
-        "sous": "OAT 10 ans 4,49 %",
-        "taux": "OAT 10 ans 4,49 % · Bund 3,19 %"
+        "valeur": "129 pb",
+        "sous": "OAT 10 ans 4,52 %",
+        "taux": "OAT 10 ans 4,52 % · Bund 3,23 %"
       },
       {
         "cle": "adjudications",
@@ -28,9 +28,9 @@
       },
       {
         "cle": "non-residents",
-        "niveau": "tension",
+        "niveau": "crise",
         "nom": "Part des non-résidents",
-        "valeur": "59,7 %"
+        "valeur": "60,0 %"
       },
       {
         "cle": "notations",
@@ -50,9 +50,9 @@
         "cle": "spread",
         "niveau": "crise",
         "nom": "10-year OAT-Bund spread",
-        "valeur": "130 bp",
-        "sous": "10-year OAT 4.49%",
-        "taux": "10-year OAT 4.49% · Bund 3.19%"
+        "valeur": "129 bp",
+        "sous": "10-year OAT 4.52%",
+        "taux": "10-year OAT 4.52% · Bund 3.23%"
       },
       {
         "cle": "adjudications",
@@ -62,9 +62,9 @@
       },
       {
         "cle": "non-residents",
-        "niveau": "tension",
+        "niveau": "crise",
         "nom": "Non-resident share",
-        "valeur": "59.7%"
+        "valeur": "60.0%"
       },
       {
         "cle": "notations",
