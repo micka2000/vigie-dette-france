@@ -1,17 +1,4 @@
 {
- "mis_a_jour": "2026-12-19T00:02+00:00",
- "echecs": [
-  {
-   "serie": "spread.json",
-   "date": "2026-12-19",
-   "erreur": "URLError : <urlopen error timed out>",
-   "passager": true
-  },
-  {
-   "serie": "non_residents_bdf.json",
-   "date": "2026-12-19",
-   "erreur": "URLError : <urlopen error timed out>",
-   "passager": true
-  }
- ]
+ "mis_a_jour": "2026-12-19T12:37+00:00",
+ "echecs": []
 }
