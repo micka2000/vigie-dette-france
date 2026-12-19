@@ -1,4 +1,10 @@
 {
- "mis_a_jour": "2026-12-19T19:31+00:00",
- "echecs": []
+ "mis_a_jour": "2026-12-19T23:41+00:00",
+ "echecs": [
+  {
+   "serie": "spread.json",
+   "date": "2026-12-19",
+   "erreur": "HTTPError : HTTP Error 403: Forbidden"
+  }
+ ]
 }
