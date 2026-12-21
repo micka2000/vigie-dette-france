@@ -1,5 +1,5 @@
 {
-  "jour": "2026-12-18",
+  "jour": "2026-12-21",
   "indice": 55,
   "niveau": "tension",
   "niveauTexte": {
@@ -17,8 +17,8 @@
         "niveau": "crise",
         "nom": "Spread OAT-Bund 10 ans",
         "valeur": "129 pb",
-        "sous": "OAT 10 ans 4,52 %",
-        "taux": "OAT 10 ans 4,52 % · Bund 3,23 %"
+        "sous": "OAT 10 ans 4,54 %",
+        "taux": "OAT 10 ans 4,54 % · Bund 3,25 %"
       },
       {
         "cle": "adjudications",
@@ -51,8 +51,8 @@
         "niveau": "crise",
         "nom": "10-year OAT-Bund spread",
         "valeur": "129 bp",
-        "sous": "10-year OAT 4.52%",
-        "taux": "10-year OAT 4.52% · Bund 3.23%"
+        "sous": "10-year OAT 4.54%",
+        "taux": "10-year OAT 4.54% · Bund 3.25%"
       },
       {
         "cle": "adjudications",
