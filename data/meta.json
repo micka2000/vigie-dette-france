@@ -1,4 +1,11 @@
 {
- "mis_a_jour": "2026-12-23T14:10+00:00",
- "echecs": []
+ "mis_a_jour": "2026-12-23T21:04+00:00",
+ "echecs": [
+  {
+   "serie": "adjudications.json",
+   "date": "2026-12-23",
+   "erreur": "URLError : <urlopen error _ssl.c:994: The handshake operation timed out>",
+   "passager": true
+  }
+ ]
 }
