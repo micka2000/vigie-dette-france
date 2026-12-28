@@ -1,11 +1,4 @@
 {
- "mis_a_jour": "2026-12-28T00:29+00:00",
- "echecs": [
-  {
-   "serie": "adjudications.json",
-   "date": "2026-12-28",
-   "erreur": "URLError : <urlopen error [Errno 104] Connection reset by peer>",
-   "passager": true
-  }
- ]
+ "mis_a_jour": "2026-12-28T17:04+00:00",
+ "echecs": []
 }
